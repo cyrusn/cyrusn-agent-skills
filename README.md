@@ -9,6 +9,7 @@ Personal agent skills for AI coding and writing tools (Raycast AI, Claude Code, 
 | [apps-script-otp-webapp](./apps-script-otp-webapp/SKILL.md) | Build a Google Apps Script web app with OTP login, a session token in PropertiesService, Google Sheets storage, and a Tailwind CSS and Alpine.js frontend. |
 | [writing-coach](./writing-coach/SKILL.md) | Refine, correct, and polish English or Chinese writing, with corrections and simpler wording. |
 | [skill-writer](./skill-writer/SKILL.md) | Help design a short, single-purpose agent skill by interviewing the user, then draft a concise `SKILL.md`. |
+| [repo-update](./repo-update/SKILL.md) | Update this repo by checking what changed, updating README.md, then running git add, git commit, and git push, asking for confirmation at each step. |
 
 ## Repository Layout
 
@@ -16,6 +17,8 @@ Personal agent skills for AI coding and writing tools (Raycast AI, Claude Code, 
 cyrusn-agent-skills/
 ├── README.md
 ├── apps-script-otp-webapp/
+│   └── SKILL.md
+├── repo-update/
 │   └── SKILL.md
 ├── skill-writer/
 │   └── SKILL.md
